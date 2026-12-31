@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#101113">
-<title>思考的形状 — Motion Lab</title>
+<title>Motion Lab · 粒子研究</title>
 <meta name="description" content="AI 思考状态动效实验室。可浏览、筛选、收藏和对比的 AI 动效库。">
 <style>
 :root{color-scheme:dark;--bg:#090a0c;--panel:#111216;--well:#0b0d10;--edge:#272a30;--fg:#f4f5f7;--dim:#a8adb8;--muted:#858b98;--hi:#d2c8ff;--accent:#cfc5ff;--selection:#b7a4ff;--inset:#1a1c23;--selected:#211d32;--track:#333641}
@@ -69,12 +69,22 @@ footer{display:flex;justify-content:space-between;align-items:center;padding:14p
  
 .ref-dot{z-index:2}.compare-caption select{appearance:none;border:1px solid var(--edge);background:var(--panel);color:var(--fg);border-radius:8px;font-size:13px;padding:6px 22px 6px 8px;max-width:158px;min-width:0;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cpath d='m3 4 3 3 3-3' fill='none' stroke='%23888' stroke-width='1.5'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 6px center}.filters{gap:4px}.filter{padding-left:9px;padding-right:9px}
 @media(max-width:790px){.gallery{max-height:480px;min-height:360px}.gallery-scroll{overflow-y:auto;min-height:0;overscroll-behavior:contain}.hero-visual{min-height:250px;padding:56px 10px 35px}.hero-visual canvas{height:210px}.stage{min-height:300px}.gallery{gap:8px}.gallery-foot{padding-top:0}.compare-caption select{max-width:105px;font-size:12px}.deck{gap:7px}.compare-next{font-size:11px}.filter{padding:6px 8px}.gallery-scroll{padding-right:3px}}
+
+.archive-link{font-size:13px;color:var(--dim);text-decoration:none;border:1px solid var(--edge);border-radius:12px;display:grid;place-items:center;min-height:42px;padding:0 11px;white-space:nowrap}.archive-link:hover{color:var(--fg);background:var(--inset)}
+.catalog-heading{grid-column:1/-1;display:flex;align-items:baseline;justify-content:space-between;padding:9px 4px 4px;gap:8px}.catalog-heading[hidden]{display:none}.catalog-heading strong{font-size:13px;font-weight:600;color:var(--fg)}.catalog-heading span{font-size:11px;color:var(--muted)}
+.new-study-badge{color:#b3dec7!important;background:color-mix(in srgb,#2b6648 22%,var(--panel))!important}html[data-theme=light] .new-study-badge{color:#235d3f!important}
+.featured-badge{color:var(--selection);background:color-mix(in srgb,var(--selected) 80%,var(--well));font-weight:600}
+@media(max-width:790px){.gallery{max-height:530px}.archive-link{font-size:12px;padding:0 9px}.catalog-heading{padding:6px 2px 1px}.catalog-heading span{font-size:10px}.brand{gap:7px}}
+@media(max-width:390px){.archive-link{min-height:40px;padding:0 7px;font-size:11px}.topright{gap:4px}}
+.presence-panel{background:var(--well);border-top:1px solid var(--edge);padding:12px 18px;display:grid;gap:8px}.presence-panel[hidden]{display:none}.presence-head{display:flex;justify-content:space-between;align-items:center;gap:8px;color:var(--dim);font-size:12px}.presence-actions{display:flex;flex-wrap:wrap;gap:5px}.presence-actions button{padding:7px 10px;border-radius:9px;border:1px solid var(--edge);background:var(--panel);color:var(--dim);font-size:13px;min-height:36px}.presence-actions button[aria-pressed=true]{background:var(--selected);border-color:var(--selection);color:var(--fg)}.presence-actions button:hover{color:var(--fg);border-color:var(--muted)}.presence-credit{font-size:12px;color:var(--muted);display:flex;gap:8px;align-items:center;flex-wrap:wrap}.presence-credit a{color:var(--dim);text-underline-offset:3px}.presence-help{font-size:12px;color:var(--muted);margin:0}.presence-badge{color:#e6bd91!important;background:color-mix(in srgb,#805024 26%,var(--panel))!important}html[data-theme=light] .presence-badge{color:#975516!important}.stage[data-touch=true] canvas#hero{touch-action:none;cursor:grab}.stage[data-touch=true] canvas#hero:active{cursor:grabbing}@media(max-width:790px){.presence-panel{padding:10px 12px}.presence-actions button{min-height:35px;padding:6px 9px}.presence-credit{font-size:11px}}
+
+.bloub-shelf{display:grid;gap:6px;padding:10px;border:1px solid var(--edge);border-radius:13px;background:var(--well);flex-shrink:0}.bloub-shelf-head{display:flex;justify-content:space-between;align-items:center;gap:8px}.bloub-shelf-head strong{font-size:13px}.bloub-shelf-head a{font-size:12px;color:var(--selection);text-decoration:none;white-space:nowrap}.bloub-shelf-head a:hover{text-decoration:underline}.bloub-previews{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:5px}.bloub-tile{border:1px solid var(--edge);background:var(--panel);border-radius:10px;display:grid;justify-items:center;align-items:center;min-width:0;text-decoration:none;color:var(--dim);padding:2px 1px 4px;gap:0}.bloub-tile:hover{border-color:var(--selection);background:var(--selected)}.bloub-tile canvas{display:block;max-width:100%;width:56px;height:56px;pointer-events:none}.bloub-tile span{font-size:11px;white-space:nowrap}.bloub-credit{font-size:10px;color:var(--muted)}.archive-link.original{color:var(--accent);border-color:color-mix(in srgb,var(--selection) 45%,var(--edge))}.bloub-shelf a:focus-visible{outline-offset:1px}@media(max-width:790px){.gallery{max-height:650px}.bloub-shelf{padding:7px;gap:5px}.bloub-tile canvas{width:52px;height:52px}.bloub-shelf-head strong{font-size:12px}.bloub-tile span{font-size:10px}.topright .archive-link.product-archive{display:none}.bloub-credit{font-size:10px}}
 </style>
 </head>
 <body>
 
 <main class="wrap">
-<header class="topbar"><div class="brand"><span class="mark" aria-hidden="true"><i></i><i></i><i></i></span>Motion Lab <span class="brand-meta">LIBRARY</span></div><div class="topright">
+<header class="topbar"><div class="brand"><span class="mark" aria-hidden="true"><i></i><i></i><i></i></span>Motion Lab <span class="brand-meta">PARTICLE STUDIES</span></div><div class="topright"><a class="archive-link original" href="./bloub.html">Bloub 原版</a><a class="archive-link product-archive" href="./product-studies.html">产品参考</a>
 <button id="theme" class="control" aria-label="切换明暗主题" title="切换明暗主题"><svg viewBox="0 0 24 24"><path d="M20.9 13.3a9 9 0 1 1-10.2-10.2 7.5 7.5 0 0 0 10.2 10.2Z"/></svg><span>主题</span></button>
 <button id="download" class="control" aria-label="下载 HTML 源码" title="下载 HTML 源码"><svg viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 17v3h16v-3"/></svg><span>源码</span></button>
 </div></header>
@@ -86,6 +96,7 @@ footer{display:flex;justify-content:space-between;align-items:center;padding:14p
 <div class="chat-view"><div class="conversation"><div class="bubble">今天有什么新的想法？</div><div class="response"><canvas id="mini" aria-hidden="true"></canvas><span id="inline-status">正在思考</span><span class="time" id="inline-time">0.0s</span></div></div></div>
 <div class="compare-view"><div class="compare-side"><canvas id="compare-a" aria-label="当前动效"></canvas><strong id="compare-a-title"></strong></div><div class="compare-side"><canvas id="compare-b" aria-label="对比动效"></canvas><div class="compare-caption"><select id="compare-choice" aria-label="选择对比动效"></select><button class="compare-next" id="compare-next" aria-label="切换对比对象" title="切换对比对象">换一个</button></div></div></div><div class="stage-foot"><span class="mode"><i class="dot"></i><span id="stage-mode">正在思考</span></span><span class="time" id="elapsed">0.0s</span></div>
 </div>
+<div class="presence-panel" id="presence-panel" hidden><div class="presence-head"><strong>角色状态</strong><span id="presence-current">自动演示</span></div><div class="presence-actions" id="presence-actions" role="group" aria-label="角色持续状态"></div><p class="presence-help" id="presence-help"></p><div class="presence-credit"><span>设计启发：</span><a href="https://github.com/meowsora/bloub" target="_blank" rel="noopener noreferrer">Bloub · meowsora</a><a id="presence-source" href="https://github.com/meowsora/bloub" target="_blank" rel="noopener noreferrer">对应源码</a><a href="https://github.com/meowsora/bloub/blob/main/LICENSE" target="_blank" rel="noopener noreferrer">MIT</a><span>独立 Canvas 实现</span></div></div>
 <div class="deck">
 <div class="timeline"><span class="time" id="phase-label">0.0s</span><input id="scrub" type="range" min="0" max="999" step="1" value="0" aria-label="循环时间轴"><span class="time" id="duration">6.4s</span></div>
 <div class="deck-bottom"><div class="controlrow">
@@ -96,11 +107,17 @@ footer{display:flex;justify-content:space-between;align-items:center;padding:14p
 <div class="field"><label for="speed">速度</label><input id="speed" type="range" min="0.3" max="2.0" step="0.1" value="1" aria-label="播放速度"><output class="value" id="speedvalue">1.0×</output></div></div>
 </div>
 </section>
-<section class="gallery" aria-label="全部动效"><header class="gallery-head"><h2>动效库 <span class="count-pill" id="count">72</span></h2><button class="control heart-filter" id="favorites" aria-label="仅看收藏" aria-pressed="false" title="仅看收藏"><svg viewBox="0 0 24 24"><path d="M20.8 8.6c0 4.3-8.8 9.4-8.8 9.4s-8.8-5.1-8.8-9.4a4.7 4.7 0 0 1 8.8-2.2 4.7 4.7 0 0 1 8.8 2.2Z"/></svg><span id="fav-count">0</span></button></header>
+<section class="gallery" aria-label="全部动效"><header class="gallery-head"><h2>动效库 <span class="count-pill" id="count">87</span></h2><button class="control heart-filter" id="favorites" aria-label="仅看收藏" aria-pressed="false" title="仅看收藏"><svg viewBox="0 0 24 24"><path d="M20.8 8.6c0 4.3-8.8 9.4-8.8 9.4s-8.8-5.1-8.8-9.4a4.7 4.7 0 0 1 8.8-2.2 4.7 4.7 0 0 1 8.8 2.2Z"/></svg><span id="fav-count">0</span></button></header>
+<div class="bloub-shelf" aria-label="Bloub 开源原版精选"><div class="bloub-shelf-head"><strong>Bloub · 原版角色</strong><a href="./bloub.html">完整交互实验室</a></div><div class="bloub-previews">
+<a class="bloub-tile" href="./bloub.html?preset=cloud" data-bloub="cloud"><canvas aria-hidden="true"></canvas><span>平面</span></a>
+<a class="bloub-tile" href="./bloub.html?preset=plush" data-bloub="plush"><canvas aria-hidden="true"></canvas><span>毛绒</span></a>
+<a class="bloub-tile" href="./bloub.html?preset=sticker" data-bloub="sticker"><canvas aria-hidden="true"></canvas><span>镭射</span></a>
+<a class="bloub-tile" href="./bloub.html?preset=matrix" data-bloub="matrix"><canvas aria-hidden="true"></canvas><span>点阵</span></a>
+</div><div class="bloub-credit">Jérémy Perret · MeowSora · MIT · 原生引擎</div></div>
 <div class="search-line"><div class="search-box"><svg viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 4 4"/></svg><input type="search" id="search" aria-label="搜索动效" placeholder="搜索动效…" autocomplete="off"></div><button id="shuffle" class="control" aria-label="随机动效" title="随机动效"><svg viewBox="0 0 24 24"><path d="M4 7h3c4 0 6 10 10 10h3m-4-4 4 4-4 4M4 17h3c1.6 0 3-1.6 4.4-3.7M13 9.6C14.4 7.9 15.6 7 17 7h3m-4-4 4 4-4 4"/></svg></button></div>
 <div class="filters" id="filters" role="group" aria-label="动效分类"></div><div class="gallery-scroll" id="gallery-scroll"><div class="grid" id="cards"></div><p class="empty" id="empty" hidden>没有匹配的动效</p></div><div class="gallery-foot"><span id="filter-count"></span><button id="reset-filters" class="text-button">清除筛选</button></div></section>
 </div>
-<footer><span>实时动效 · 非真实推理过程</span><span>参考款为独立实现，非官方组件</span></footer>
+<footer><span>实时动效 · 非真实推理过程</span><span>原 87 款全部保留 · Bloub 原版独立模块 · <a href="./product-studies.html">产品参考</a></span></footer>
 </main>
 
 <script>
@@ -352,26 +369,341 @@ function ghost(c,t,p,sm){c.save();c.translate(0,6*sin(t*1.6));let pts=[];for(let
 function seedling(c,t,p,sm){let a=.5+.5*sin(t*1.3);line(c,[0,45],[0,-13],p.aqua,.9,4);for(let i=0;i<2;i++){let s=i===0?-1:1,theta=s*(.7+.3*a);c.save();c.translate(0,-6+i*3);c.rotate(theta);let g=c.createLinearGradient(0,-42,0,10);g.addColorStop(0,rgba(p.aqua,.8));g.addColorStop(1,rgba(p.gold,.6));c.fillStyle=g;c.beginPath();c.ellipse(0,-24,14,27,0,0,TAU);c.fill();c.restore()}arc(c,14,0,PI,p.secondary,.5,2,0,42)}
 add("眨眼助手","Blink",6,3.8,blink);add("好奇的眼睛","Curious Eyes",6,4.8,eyes);add("像素伙伴","Pixel Bot",6,5, pixelBot);add("天线机器人","Antenna Bot",6,5,antenna);add("幽灵助手","Floating Ghost",6,4.1,ghost);add("生长幼苗","Seedling",6,4.8,seedling);
 
+// Particle Studies: original, deterministic 3D particle choreography.
+// Each particle keeps identity in every transformation. The five loops close analytically.
+const particleModes = [
+ {title:"潮汐",en:"Tidal Surface",id:"study-tidal",period:5.6,desc:"波峰绕着球面流动，局部鼓起与暗下。"},
+ {title:"双生",en:"Binary Nucleus",id:"study-binary",period:6.8,desc:"一个球缓缓分成两个相互牵引的小球，再融合。"},
+ {title:"深旋",en:"Event Horizon",id:"study-horizon",period:7.2,desc:"实体球面打开成有体积的环面，转动后收合。"},
+ {title:"折跃",en:"Helix Fold",id:"study-helix",period:6.6,desc:"球体中的粒子梳成两束立体螺旋，再顺着各自的轨迹复原。"},
+ {title:"凝核",en:"Gravity Well",id:"study-gravity",period:5.8,desc:"外层粒子依次沿弧线坠入核心，反向释放；安静地呼吸。"},
+ {title:"经纬",en:"Latitude Weave",id:"study-latitude",period:7.4,desc:"球面粒子像织线一样沿纬度收束为层层轨带，交错转动，再展布。"},
+ {title:"晶相",en:"Crystalline Phase",id:"study-crystal-phase",period:8.0,desc:"流体般的球面粒子逐渐形成规整的三维晶面，轻轻翻转后软化。"},
+ {title:"星漩",en:"Spiral Nebula",id:"study-nebula",period:7.6,desc:"球壳展开成三支有厚度的旋涡，星尘从中央涌向外缘。"},
+ {title:"回响",en:"Echo Shells",id:"study-echo-shells",period:6.2,desc:"大小两层粒子壳交替向外扩散，明暗像脉搏一样传过球面。"},
+ {title:"翻面",en:"Unfolding Membrane",id:"study-membrane",period:7.0,desc:"球面沿一极展开为柔软曲面，转动暴露另一面再复原。"},
+ {title:"扭结",en:"Trefoil Knot",id:"study-trefoil",period:8.4,desc:"粒子在空间中编成三瓣闭合回路，轨迹互相交叠但不连成线。"}
+];
+const studySeeds = new Map();
+function seedCloud(n){
+ if(studySeeds.has(n))return studySeeds.get(n);
+ const a=[];
+ for(let i=0;i<n;i++){
+   const y=1-2*(i+.5)/n, r=Math.sqrt(Math.max(0,1-y*y)), a0=i*2.399963229728653, h=rnd(i+301);
+   a.push({i,y,r,a0,h,q:rnd(i+1379),w:rnd(i+928),v:(i+.5)/n});
+ }
+ studySeeds.set(n,a);return a;
+}
+function bell(a){return Math.exp(-a*a)}
+function cycleGate(u,a,b,c,d){return smooth((u-a)/(b-a))*(1-smooth((u-c)/(d-c)))}
+function particleStudy(c,t,p,small,kind,mini=false){
+ const spec=particleModes[kind],u=phase(t,spec.period),b=TAU*u;
+ const n=mini?64:small?96:324, src=seedCloud(n), points=[];
+ const shell=cycleGate(u,.08,.34,.64,.94);
+ const baseR=44+1.5*cos(b*2);
+ for(const P of src){
+   const {i,y,r,a0,h,q,w,v}=P;
+   // Inertial tangential flow and continuous phase; a closed positional cycle.
+   let theta=a0+b+0.17*sin(b*2+y*2.5), sy=y, R=baseR;
+   let x=R*r*cos(theta), yy=R*sy, z=R*r*sin(theta), light=.0, size=1;
+   if(kind===0){
+     // A paired helical pressure wave travels on the surface. Both radius and density change.
+     const a=theta+1.5*y-b*2;
+     const w1=cos(3.3*y+a-b*2),w2=cos(6.4*y-a+b);
+     let ripple=.72*w1+.28*w2, wcrest=Math.pow(.5+.5*ripple,6);
+     const radius=44+10*ripple*(.66+.34*sin(b)*sin(b));
+     const dy=.075*sin(a-b)*Math.sqrt(1-y*y);
+     const nY=clamp(y+dy,-1,1),nR=Math.sqrt(1-nY*nY);
+     let a1=theta+.26*sin(5*y-b*2)+.11*sin(a);
+     x=radius*nR*cos(a1);yy=radius*nY;z=radius*nR*sin(a1);
+     light=.64*wcrest;size=.83+.33*wcrest;
+   } else if(kind===1) {
+     // Alternating seeds are assigned to each lobe, while each lobe retains a full spherical lattice.
+     // Global rotation is restrained so the separation remains legible; no particles pop in/out.
+     const s=i%2===0?-1:1, count=n/2, j=Math.floor(i/2), y2=1-2*(j+.5)/count, rr=Math.sqrt(1-y2*y2);
+     // Matching y and azimuth makes division coherent without crossing lots of particles.
+     const a2=a0+b+s*.30*sin(b);
+     const rr2=28.2+.9*cos(b*2+s);
+     let sep=30.5, tx=s*sep+rr2*rr*cos(a2), ty=rr2*y2+s*5*sin(b), tz=rr2*rr*sin(a2);
+     x=lerp(x,tx,shell);yy=lerp(yy,ty,shell);z=lerp(z,tz,shell);
+     light=.22*Math.pow(.5+.5*cos(theta-s*b*2),5);
+   } else if(kind===2) {
+     // A true torus, not a flattened circle: the hole opens from an entire sphere.
+     // The poloidal rotation makes surface dots flow around the tube.
+     let a=a0+b, tube=TAU*fract(i*.7548776662)+b*2;
+     const major=38+2*cos(b*2),minor=14.0;
+     const rr=major+minor*cos(tube);
+     const tx=rr*cos(a),ty=minor*sin(tube),tz=rr*sin(a);
+     x=lerp(x,tx,shell);yy=lerp(yy,ty,shell);z=lerp(z,tz,shell);
+     light=.40*shell*Math.pow(.5+.5*cos(tube-a+b),5);size=.94+.13*shell;
+   } else if(kind===3){
+     // Two intertwined particle strands. Preserve the vertical order, and give each strand volume.
+     const s=i%2===0?-1:1, omega=(P.v-.5)*TAU*1.58+b+Math.PI*(s===1?1:0);
+     const spread=(w-.5)*9,thick=4.8*(q-.5);
+     let endcap=.68+.32*sin(Math.PI*P.v),rr=(27+spread)*endcap;
+     const tx=rr*cos(omega)+thick*cos(omega+Math.PI/2),ty=y*53.0+(h-.5)*6,tz=rr*sin(omega)+thick*sin(omega+Math.PI/2);
+     x=lerp(x,tx,shell);yy=lerp(yy,ty,shell);z=lerp(z,tz,shell);
+     light=.31*shell*Math.pow(.5+.5*cos(omega-b*2),5);size=.85+.15*shell;
+   } else if(kind===4) {
+     // A radial implosion fronts from the poles to the equator. Dense core remains a 3D cloud.
+     const delay=.14*(.5+.5*cos(a0+2*y));
+     const contraction=cycleGate(u,.06+delay,.31+delay,.59+delay,.85+delay*.75);
+     const swirl=theta+contraction*(1.8+1.0*(1-y*y));
+     const coreR=8+h*14;
+     const rad=lerp(46+(q-.5)*3,coreR,contraction);
+     x=rad*r*cos(swirl); yy=rad*y;z=rad*r*sin(swirl);
+     // Peripheral points fall inward like a curved gravitational stream; none disappear.
+     light=.28*contraction+.24*Math.pow(.5+.5*cos(swirl-b*2),6);size=.88-.25*contraction;
+   } else if(kind===5){
+     // Six independently moving latitude bands. Quantised latitudes are linked to their origins;
+     // slight lifting of each band creates a staggered depth hierarchy instead of a static globe.
+     const bands=mini?5:6,band=Math.min(bands-1,Math.floor(v*bands)),by=1-2*(band+.5)/bands;
+     const local=(v*bands-band-.5),ak=theta+(band-(bands-1)/2)*.42*sin(b);
+     let ringY=43*by+2.3*sin(b*2+band*.8)+local*3.8;
+     const rad=44*Math.sqrt(1-by*by)+2.7*sin(b+band*1.4);
+     let tx=rad*cos(ak),ty=ringY+2.4*sin(ak*2+b+band),tz=rad*sin(ak);
+     const layer=cycleGate(u,.045+band*.012,.29+band*.025,.62+band*.014,.88+band*.014);
+     x=lerp(x,tx,layer);yy=lerp(yy,ty,layer);z=lerp(z,tz,layer);
+     light=.53*layer*Math.pow(.5+.5*cos(b*2-ak+band*.48),5);size=.90+.13*layer;
+   } else if(kind===6){
+     // Superellipsoid with p gradually moving from sphere to rounded cube. Surface sites are
+     // distributed across the faces via a single smooth, invertible radial mapping.
+     const face=cycleGate(u,.10,.36,.67,.95),pow=2+8*face;
+     // Keep pattern attached to crystal rather than sliding over its faces.
+     const az=a0+.25*sin(b),nx=r*cos(az),ny=y,nz=r*sin(az);
+     const mag=Math.pow(Math.pow(Math.abs(nx),pow)+Math.pow(Math.abs(ny),pow)+Math.pow(Math.abs(nz),pow),1/pow);
+     const radius=lerp(44,34.3,face)/mag;
+     x=radius*nx; yy=radius*ny; z=radius*nz;
+     let d1=Math.max(Math.abs(nx),Math.abs(ny),Math.abs(nz)),d2=Math.abs(nx)+Math.abs(ny)+Math.abs(nz)-d1;
+     light=.24*face+.35*face*Math.pow(.5+.5*cos(b*2+ny*5+nx*3),5);size=.98+.08*face;
+   } else if(kind===7){
+     // Arms of a thick logarithmic-like spiral. The inside travels faster, but phase is closed.
+     // Ordered radius and arm assignment keep the same point track on every loop.
+     let arm=i%3,rr=3.5+53*Math.pow(q,.75);
+     let a=arm*TAU/3+2.65*Math.log(1+rr/10)+b+(w-.5)*.60+(1-rr/58)*.45*sin(b*2);
+     const thickness=3+7*bell((rr-18)/23);
+     const tx=rr*cos(a),ty=(h-.5)*thickness*2+3*sin(3*a+b)*(rr/58),tz=rr*sin(a);
+     const m=cycleGate(u,.06,.30,.68,.96);
+     x=lerp(x,tx,m);yy=lerp(yy,ty,m);z=lerp(z,tz,m);
+     light=.35*m*(1-rr/60)+.32*m*Math.pow(.5+.5*cos(4*a-b*2),5);size=.80+.25*(1-rr/58);
+   } else if(kind===8){
+     // Two complete spherical layers. Their radii trade energy without creating or deleting
+     // particles; bright leading waves travel along both shells.
+     const group=i%2,count=n/2,j=Math.floor(i/2),v2=(j+.5)/count,y2=1-2*v2,rr=Math.sqrt(1-y2*y2);
+     const pulse=.5+.5*cos(b+group*Math.PI);
+     let inner=22+8*pulse,outer=43+5*pulse;
+     let target=group===0?inner:outer;
+     let m=.72+.28*sin(b)*sin(b),az=a0+(group===0?-b:b);
+     const wave=cos(y2*5.5-b*2+group*.8),crest=Math.pow(.5+.5*wave,7);
+     const rad=lerp(baseR,target,m)+2.8*wave;
+     x=rad*rr*cos(az);yy=rad*y2;z=rad*rr*sin(az);
+     light=.63*crest;size=group===0?.78:.96;
+   } else if(kind===9){
+     // Azimuthal equal-area unfolding: one pole becomes the centre, the other the rim.
+     // A cupped membrane stays connected as the viewer sees both sides.
+     const m=cycleGate(u,.06,.31,.66,.96);
+     const rad=54*Math.sqrt(v),az=a0+b*.0+.36*sin(b);
+     const bowl=19*(1-v)-4 + 4.4*sin(3*az+b*2)*v;
+     const tx=rad*cos(az),ty=bowl,tz=rad*sin(az);
+     x=lerp(x,tx,m);yy=lerp(yy,ty,m);z=lerp(z,tz,m);
+     light=.5*m*Math.pow(.5+.5*cos(az-b*2+v*3),6);size=.92+.1*m;
+   } else if(kind===10){
+     // Closed (2,3) torus knot with a thin cross-section, sampled uniformly along the curve.
+     // All points have their own offset; the crossing is real depth, not drawing over itself.
+     const m=cycleGate(u,.09,.33,.68,.95),a=v*TAU+b*.0+.12*sin(b);
+     let rr=30+11*cos(3*a),tx=rr*cos(2*a),ty=11*sin(3*a),tz=rr*sin(2*a);
+     const aa=q*TAU,spread=1.9+2.4*w;
+     tx+=spread*cos(aa)*cos(2*a);tz+=spread*cos(aa)*sin(2*a);ty+=spread*sin(aa);
+     x=lerp(x,tx,m);yy=lerp(yy,ty,m);z=lerp(z,tz,m);
+     light=.4*m*Math.pow(.5+.5*cos(a*3-b*2),6);size=.87+.15*m;
+   }
+   let tiltX=kind===2?lerp(-.22,-.88,shell):kind===3?-.16:.24+.16*cos(b);
+   let tiltY=kind===1?.32+.22*sin(b):kind===3?.30+.16*sin(b):.12+.19*sin(b);
+   let tiltZ=kind===2?-.30+.18*sin(b):kind===3?-.32-.14*sin(b):kind===1?-.10+.13*sin(b):-.22+.11*sin(b);
+   if(kind===5){tiltX=.24+.20*sin(b);tiltY=.22;tiltZ=-.20+.10*cos(b);}
+   if(kind===6){tiltX=.40+.18*sin(b);tiltY=b;tiltZ=-.16+.13*cos(b);}
+   if(kind===7){tiltX=lerp(-.18,-.92,shell);tiltY=.18*sin(b);tiltZ=-.26+.09*cos(b);}
+   if(kind===8){tiltX=-.27+.11*cos(b);tiltY=.29;tiltZ=.15*sin(b);}
+   if(kind===9){tiltX=lerp(-.18,-1.11,shell)+.16*sin(b);tiltY=.26;tiltZ=-.22+.22*sin(b);}
+   if(kind===10){tiltX=lerp(.18,-1.25,shell)+.17*sin(b);tiltY=b;tiltZ=-.28;}
+   const pos=rot(x,yy,z,tiltX,tiltY,tiltZ),k=265/(265+pos[2]);
+   const depth=clamp((57-pos[2])/114),facing=Math.pow(depth,.86);
+   const flicker=.5+.5*sin(b*2+a0*1.33);
+   const alpha=clamp((mini?.36:small?.28:.16)+.63*facing+.16*light+.065*flicker);
+   const radius=(mini?(2.0+1.02*facing):small?(1.33+.80*facing):(.68+.99*facing))*k*size*(.85+.25*q);
+   points.push({x:pos[0]*k,y:pos[1]*k,z:pos[2],r:radius,a:alpha});
+ }
+ points.sort((a,b)=>b.z-a.z);
+ for(const pt of points){
+   // Subtle optical scatter only on the foreground. No lines and no external decorative halo.
+   if(!small && dark && pt.a>.69)dot(c,pt.x,pt.y,pt.r*1.55,p.ink,pt.a*.045);
+   dot(c,pt.x,pt.y,pt.r,p.ink,pt.a);
+ }
+}
+particleModes.forEach((v,i)=>{
+ v.cat=0;v.tag="粒子精选";v.inspiration="原创 · 粒子系列";v.featured=true;v.draw=(c,t,p,small,mini)=>particleStudy(c,t,p,small,i,mini);
+});
+effects[0].featured=true;
+effects.splice(1,0,...particleModes);
+const featuredCount=1+particleModes.length;
+// Presence studies — independent Canvas 2D implementations inspired by Bloub's
+// state / gesture separation, pose-continuous transitions, radial silhouettes,
+// and spring-damped touch response. No Bloub code/assets are redistributed.
+const BLOUB="https://github.com/meowsora/bloub";
+const presenceStates=[
+ ["auto","自动"],["idle","待机"],["listen","聆听"],["think","思考"],["work","执行"],["speak","回答"],["done","完成"]
+];
+const presenceTargets={
+ idle:[0,0,0,0,0,0,0],
+ listen:[.16,-.08,.28,.35,0,.05,.02],
+ think:[.84,-.48,.32,-.1,.02,.24,.16],
+ work:[.47,.31,-.12,.18,.6,.12,.08],
+ speak:[.08,.12,.06,.48,.12,.45,.12],
+ done:[0,0,.12,.08,0,.12,.23]
+};
+// Channels: density, yaw, pitch, aperture, scanning, energy, lift.
+const presenceSequence=[["idle",0],["listen",1.1],["think",2.4],["work",4.6],["speak",6.25],["done",7.9],["idle",9.05]];
+const PRESENCE_PERIOD=10.4;
+const omega=[13,5.8,7.5,10,8,9,7,16,16];
+for(const target of Object.values(presenceTargets))target.push(target[1],target[2]);
+function presenceAuto(t){
+ const tc=phase(t,PRESENCE_PERIOD)*PRESENCE_PERIOD;
+ let a=presenceSequence[0],b=presenceSequence[0];
+ for(let i=1;i<presenceSequence.length;i++){if(tc<presenceSequence[i][1])break;a=presenceSequence[i-1];b=presenceSequence[i]}
+ let dt=tc-b[1],from=presenceTargets[a[0]],to=presenceTargets[b[0]];
+ return {state:b[0],pose:to.map((v,i)=>lerp(from[i],v,smooth(dt/(i===0||i>=7?.34:.62))))};
+}
+function createPresenceController(initial){
+ let pos=initial.slice(),velocity=pos.map(()=>0),goal=pos.slice(),mode="auto",state="idle";
+ return {get mode(){return mode},get state(){return state},get pose(){return pos.slice()},set(next,clock){
+   if(next==="auto"){mode="auto";return}
+   mode="manual";state=next;goal=presenceTargets[next].slice();
+ },step(dt,clock){
+   if(mode==="auto"){const sample=presenceAuto(clock);state=sample.state;goal=sample.pose}
+   for(let i=0;i<pos.length;i++){
+    const w=omega[i],x=pos[i]-goal[i],v=velocity[i],e=Math.exp(-w*dt),k=v+w*x;
+    pos[i]=goal[i]+(x+k*dt)*e;velocity[i]=(v-w*k*dt)*e;
+   }
+ },reset(clock){const sample=presenceAuto(clock);pos=sample.pose.slice();velocity=pos.map(()=>0);goal=pos.slice();state=sample.state;mode="auto"}};
+}
+let presenceController=createPresenceController(presenceTargets.idle),touch={x:0,y:0,dx:0,dy:0,strength:0,down:false,active:false},presenceClock=0;
+function presencePose(t,interactive){return interactive?{state:presenceController.state,pose:presenceController.pose}:presenceAuto(t)}
+function hash01(i){return fract(Math.sin(i*127.1+311.7)*43758.5453123)}
+function presenceParticles(c,t,p,small,mini,pose){
+ const [density,yaw,pitch,open,scan,energy,lift]=pose, n=small?112:300;
+ const breath=1+.025*sin(t*2.8)+.015*cos(t*4.7),points=[];
+ for(let i=0;i<n;i++){
+  const v=1-2*(i+.5)/n,theta=i*2.3999632297+t*.42,R=44*breath;
+  const s=Math.sqrt(1-v*v);let x=R*s*cos(theta),y=R*v,z=R*s*sin(theta);
+  // Local density anticipates directional rotation; stable particle IDs, no check overlay.
+  const weight=clamp(density*.86),r=46+6*sin(i*1.87+t*.8),angle=theta;
+  x=lerp(x,r*cos(angle),weight);z=lerp(z,r*sin(angle),weight);y=lerp(y,v*9+3*sin(theta*2+t),weight);
+  const pulse=expPulse(theta+t*3.8,scan),response=.025*energy*sin(t*10+i*.047);
+  let a=rot(x*(1+response),y*(1+.10*open),z*(1+response),-.20+.47*pitch,.25+t*.22,-.20+.62*yaw);
+  let b=project(a),depth=clamp((57-a[2])/114);
+  points.push({x:b[0],y:b[1]-lift*13,z:a[2],r:(mini?1.75:small?1.04:.68)+depth*(mini?.80:small?.67:1.03)+pulse*.24,a:(mini?.37:.18)+(mini?.57:.69)*depth+.13*pulse});
+ }
+ points.sort((a,b)=>b.z-a.z);for(const q of points)dot(c,q.x,q.y,q.r,p.ink,q.a);
+}
+function expPulse(a,w){return Math.pow((sin(a)+1)*.5,7)*w}
+function radialContour(c,rad,rx,ry,kind){
+ const n=120;
+ c.beginPath();for(let i=0;i<=n;i++){let a=TAU*i/n,r=rad(a,kind);let x=rx*r*cos(a),y=ry*r*sin(a);i?c.lineTo(x,y):c.moveTo(x,y)}c.closePath();
+}
+function softRadius(a,kind){
+ if(kind===1)return 1+.075*cos(3*a-.8)+.035*sin(5*a); // three-lobed pebble
+ return 1+.047*cos(5*a+.6)+.024*sin(3*a);
+}
+function roleTransform(c,t,pose){const [density,yaw,pitch,open,scan,energy,lift]=pose;let breathe=.016*sin(t*2.5)+.012*cos(t*3.7);
+ c.translate(yaw*6,-lift*16+1.2*sin(t*2));c.rotate(yaw*.24);c.scale(1+breathe+.04*density+.026*energy,1-breathe-.05*density-.018*energy)
+}
+function roleEyes(c,t,pose,col,kind=0,mini=false){
+ const [density,yaw,pitch,open,scan,energy,lift]=pose;
+ const blink=1-Math.pow(Math.max(0,cos(t*1.34+1.8)),85)*.95;
+ const eyeX=pose[7]*11,eyeY=-pose[8]*11-3, height=(5.9+open*5+energy*1.5)*blink;
+ for(const side of [-1,1]){
+  const x=eyeX+side*13.5,y=eyeY+side*yaw*2;
+  c.fillStyle=col;c.beginPath();c.ellipse(x,y,kind===2?4.3:4.9,Math.max(.7,height),side*yaw*.11,0,TAU);c.fill();
+  if(!mini&&kind!==2&&blink>.45){dot(c,x-1.4,y-2.6,1.05,[255,255,255],.68)}
+ }
+ const smile=smooth((energy-.14)/.21);if(smile>0){c.save();c.globalAlpha=smile;c.strokeStyle=col;c.lineWidth=1.8;c.beginPath();c.arc(eyeX,eyeY+13,4.5,0.12,PI-.12);c.stroke();c.restore()}
+}
+function presenceGel(c,t,p,small,mini,pose){
+ c.save();roleTransform(c,t,pose);
+ let g=c.createRadialGradient(-19,-27,1,6,8,64);
+ g.addColorStop(0,"#fff4d9");g.addColorStop(.23,"#f6ca96");g.addColorStop(.62,"#e88d70");g.addColorStop(1,"#a64c67");
+ radialContour(c,softRadius,43.5,42,1);c.fillStyle=g;c.fill();
+ c.save();c.clip();let h=c.createRadialGradient(-20,-24,1,-18,-21,36);h.addColorStop(0,"rgba(255,255,255,.52)");h.addColorStop(.3,"rgba(255,255,255,.14)");h.addColorStop(1,"rgba(255,255,255,0)");c.fillStyle=h;c.fillRect(-60,-60,120,120);c.restore();
+ roleEyes(c,t,pose,"#42274b",0,mini);c.restore();
+}
+function presencePlush(c,t,p,small,mini,pose,interactive){
+ c.save();roleTransform(c,t,pose);
+ let base=c.createRadialGradient(-20,-24,1,10,10,54);base.addColorStop(0,"#b8ded8");base.addColorStop(.5,"#75b9b1");base.addColorStop(1,"#356c75");
+ radialContour(c,softRadius,42,41,2);c.fillStyle=base;c.fill();
+ let N=small?350:1600;
+ for(let i=0;i<N;i++){
+  let theta=i*2.3999632297,rr=Math.sqrt((i+.5)/N),rad=softRadius(theta,2),x=42*rr*rad*cos(theta),y=41*rr*rad*sin(theta);
+  let k=hash01(i),k2=hash01(i+29),length=2.3+4.2*k+2.6*rr,phi=theta+.65*(k2-.5)+.20*sin(t*2+theta*3)+.14*pose[1];
+  let brush=interactive?touch.strength*Math.exp(-((x-touch.x)**2+(y-touch.y)**2)/470):0;
+  let ux=cos(phi)*length+brush*touch.dx*8,uy=sin(phi)*length+brush*touch.dy*8;
+  let light=clamp(.48-x*.005-y*.007+(k-.5)*.35);
+  c.strokeStyle=rgba(mix([35,83,95],[210,247,230],light),.38+.40*k);c.lineWidth=small?.65:.38+.43*k;c.beginPath();c.moveTo(x,y);c.quadraticCurveTo(x+ux*.43-uy*.19,y+uy*.43+ux*.19,x+ux,y+uy);c.stroke()
+ }
+ // Felt eyes sit in the coat rather than floating over it.
+ roleEyes(c,t,pose,"#173943",2,mini);c.restore();
+}
+function presenceMatrix(c,t,p,small,mini,pose){
+ const [density,yaw,pitch,open,scan,energy,lift]=pose;
+ c.save();roleTransform(c,t,pose);
+ let g=c.createLinearGradient(-42,-42,42,42);g.addColorStop(0,"#30403e");g.addColorStop(.5,"#182925");g.addColorStop(1,"#10201d");
+ c.fillStyle=g;c.beginPath();c.roundRect(-45,-39,90,78,20);c.fill();c.strokeStyle="#53726b";c.lineWidth=1.2;c.stroke();
+ let step=small?7:5.5, nx=small?11:15, ny=small?9:11;
+ for(let j=0;j<ny;j++)for(let i=0;i<nx;i++){
+  let x=(i-(nx-1)/2)*step,y=(j-(ny-1)/2)*step;
+  const ex=pose[7]*7,ey=-pose[8]*9,blink=1-Math.pow(Math.max(0,cos(t*1.34+1.8)),85)*.98;
+  let v=0;for(const side of [-1,1]){let xx=(x-ex-side*14)/(small?6.5:7.5),yy=(y-ey)/(Math.max(2.0,(7+open*7)*blink));v=Math.max(v,1-smooth((xx*xx+yy*yy-.44)/.8))}
+  let scanLine=Math.pow((1+sin(y*.24-t*3.5))*.5,12)*scan,glow=Math.max(v,.04+scanLine*.24+energy*.05*sin(i+j+t*10));
+  c.fillStyle=rgba(mix([38,84,75],[162,255,207],glow),.5+.5*glow);
+  c.beginPath();c.roundRect(x-step*.33,y-step*.33,step*.66,step*.66,step*.17);c.fill();
+ }
+ c.restore()
+}
+const presenceStudies=[
+ {id:"presence-field",title:"星尘 · 有感",en:"Living Field",cat:0,minor:"连续状态 · 粒子",desc:"保持粒子身份，密度先于旋转；状态可任意打断。",source:"animation/playback.ts",render:presenceParticles},
+ {id:"presence-gel",title:"软糖 · 呼吸",en:"Soft Presence",cat:6,minor:"眼神 · 柔性轮廓",desc:"眼神先导身体，微呼吸和独立眨眼。",source:"states/think.ts",render:presenceGel},
+ {id:"presence-plush",title:"绒核 · 触感",en:"Tactile Plush",cat:6,minor:"触摸 · 回弹",desc:"手指划过毛绒会拨动纤维，放开后逐渐归位。",source:"materials/plush/brush.ts",render:presencePlush},
+ {id:"presence-matrix",title:"像素 · 值守",en:"Matrix Presence",cat:6,minor:"点阵 · 状态",desc:"用眼睛和扫描光表达 Agent 状态。",source:"materials/matrix/index.ts",render:presenceMatrix}
+];
+presenceStudies.forEach(f=>{
+ f.presence=true;f.period=PRESENCE_PERIOD;f.tag="BLOUB STUDY";f.inspiration="Bloub 启发 · 独立实现";
+ f.reference=["Bloub 启发",BLOUB+"/blob/main/packages/core/src/"+f.source];
+ f.draw=(c,t,p,small,mini,interactive=false)=>f.render(c,t,p,small,mini,presencePose(t,interactive).pose,interactive)
+});
+effects.splice(featuredCount,0,...presenceStudies);
+const presenceEnd=featuredCount+presenceStudies.length;
+
+
 let chosen=0,playing=!reduced,speed=1,t=0,elapsed=0,doneAt=null,last=0,raf=0,canvases=[];
-let compareId=2,activeFilter="all",onlyFavorites=false,visibleIds=[];
+let compareId=1,activeFilter="all",onlyFavorites=false,visibleIds=[];
 const hero=$("#hero"),mini=$("#mini"),cards=$("#cards"),tiles=[];
 let favs=new Set();try{favs=new Set(JSON.parse(localStorage.getItem("motion-lab-favorites")||"[]"))}catch{}
+const featureHeading=document.createElement("div"),libraryHeading=document.createElement("div"),presenceHeading=document.createElement("div");featureHeading.className=libraryHeading.className=presenceHeading.className="catalog-heading";presenceHeading.innerHTML="<strong>角色与状态实验</strong><span>4 款 · 独立近似</span>";featureHeading.innerHTML="<strong>粒子精选</strong><span>12 款 · 6 款新作</span>";libraryHeading.innerHTML="<strong>完整动效库</strong><span>其余原有案例</span>";cards.append(featureHeading);
 const heart='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.8 8.6c0 4.3-8.8 9.4-8.8 9.4s-8.8-5.1-8.8-9.4a4.7 4.7 0 0 1 8.8-2.2 4.7 4.7 0 0 1 8.8 2.2Z"/></svg>';
 function setFav(i){const f=effects[i];if(favs.has(f.id))favs.delete(f.id);else favs.add(f.id);try{localStorage.setItem("motion-lab-favorites",JSON.stringify([...favs]))}catch{};syncFavs();applyFilters(false)}
 function syncFavs(){tiles.forEach((tile,i)=>{let b=tile.querySelector(".tile-fav"),on=favs.has(effects[i].id);b.setAttribute("aria-pressed",String(on));b.setAttribute("aria-label",(on?"取消收藏 ":"收藏 ")+effects[i].title)});$("#fav-count").textContent=favs.size}
 effects.forEach((f,i)=>{
- const tile=document.createElement("div");tile.className="tile";tile.dataset.index=i;
+ if(i===featuredCount)cards.append(presenceHeading);if(i===presenceEnd)cards.append(libraryHeading);const tile=document.createElement("div");tile.className="tile";tile.dataset.index=i;
  const button=document.createElement("button");button.className="card";button.type="button";button.dataset.index=i;button.setAttribute("aria-pressed",String(i===0));button.setAttribute("aria-label",f.title);
  button.innerHTML='<div class="card-visual"><canvas aria-hidden="true"></canvas></div><div class="card-desc"><strong>'+f.title+'</strong><span class="selection" aria-hidden="true"></span></div>';
  button.addEventListener("click",()=>{select(i);if(window.innerWidth<=790&&$("#stage").getBoundingClientRect().bottom<12)document.querySelector(".lab").scrollIntoView({behavior:reduced?"instant":"smooth",block:"start"})});
  const favorite=document.createElement("button");favorite.type="button";favorite.className="tile-fav";favorite.innerHTML=heart;favorite.addEventListener("click",()=>setFav(i));
- if(f.reference||f.inspiration){const badge=document.createElement("span");badge.className="ref-dot";badge.textContent=f.reference?"参考":"风格";tile.append(badge)}
+ if(f.featured||f.reference||f.inspiration){const badge=document.createElement("span");badge.className="ref-dot";badge.textContent=f.presence?"研究":f.featured?(i===0?"标杆":i>5?"新作":"精选"):(f.reference?"参考":"风格");if(f.presence)badge.classList.add("presence-badge");if(f.featured)badge.classList.add("featured-badge");if(i>5&&i<featuredCount)badge.classList.add("new-study-badge");tile.append(badge)}
  tile.append(button,favorite);cards.append(tile);tiles.push(tile);
  canvases.push({c:button.querySelector("canvas"),i,type:"thumbnail",visible:true});
 });
-const filters=[["all","全部"],["reference","产品参考"],...categoryNames.map((n,i)=>[String(i),n])];
+const filters=[["all","全部"],["featured","粒子精选"],["presence","角色实验"],["new","粒子新作"],["reference","产品参考"],...categoryNames.map((n,i)=>[String(i),n])];
 filters.forEach(([key,name])=>{let b=document.createElement("button");b.type="button";b.className="filter";b.dataset.filter=key;b.textContent=name;b.setAttribute("aria-pressed",String(key==="all"));b.addEventListener("click",()=>{activeFilter=key;applyFilters()});$("#filters").append(b)});
-function applyFilters(scroll=true){let q=$("#search").value.toLowerCase().trim().split(/\s+/).filter(Boolean);visibleIds=[];effects.forEach((f,i)=>{let ref=f.reference?.[0]||f.inspiration||"",search=[f.title,f.en,ref,categoryNames[f.cat],categoryEn[f.cat],f.reference?"参考 产品":"原创",f.tag].join(" ").toLowerCase();let visible=(activeFilter==="all"||activeFilter==="reference"&&!!(f.reference||f.inspiration)||String(f.cat)===activeFilter)&&(!onlyFavorites||favs.has(f.id))&&q.every(a=>search.includes(a));tiles[i].hidden=!visible;if(visible)visibleIds.push(i)});$("#count").textContent=effects.length;$("#filter-count").textContent=visibleIds.length+" / "+effects.length+" 款";$("#empty").hidden=!!visibleIds.length;$("#filters").querySelectorAll("button").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.filter===activeFilter)));$("#favorites").setAttribute("aria-pressed",String(onlyFavorites));if(scroll)$("#gallery-scroll").scrollTop=0; if(!playing)requestAnimationFrame(render)}
+function applyFilters(scroll=true){let q=$("#search").value.toLowerCase().trim().split(/\s+/).filter(Boolean);visibleIds=[];effects.forEach((f,i)=>{let ref=f.reference?.[0]||f.inspiration||"",search=[f.title,f.en,ref,categoryNames[f.cat],categoryEn[f.cat],f.reference?"参考 产品":"原创",f.tag,f.featured?"粒子精选":"",f.desc||""].join(" ").toLowerCase();let visible=(activeFilter==="all"||activeFilter==="featured"&&!!f.featured||activeFilter==="presence"&&!!f.presence||activeFilter==="new"&&i>5&&i<featuredCount||activeFilter==="reference"&&!f.presence&&!!(f.reference||f.id==="v1-0"||f.inspiration&&!f.featured)||String(f.cat)===activeFilter)&&(!onlyFavorites||favs.has(f.id))&&q.every(a=>search.includes(a));tiles[i].hidden=!visible;if(visible)visibleIds.push(i)});featureHeading.hidden=!(visibleIds.some(i=>i<featuredCount));presenceHeading.hidden=!(visibleIds.some(i=>i>=featuredCount&&i<presenceEnd));libraryHeading.hidden=!(visibleIds.some(i=>i>=presenceEnd));$("#count").textContent=effects.length;$("#filter-count").textContent=visibleIds.length+" / "+effects.length+" 款";$("#empty").hidden=!!visibleIds.length;$("#filters").querySelectorAll("button").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.filter===activeFilter)));$("#favorites").setAttribute("aria-pressed",String(onlyFavorites));if(scroll)$("#gallery-scroll").scrollTop=0; if(!playing)requestAnimationFrame(render)}
 function move(dir){let items=visibleIds.length?visibleIds:effects.map((_,i)=>i),p=items.indexOf(chosen);select(items[(p+dir+items.length)%items.length]);if(window.innerWidth>790)tiles[chosen]?.scrollIntoView({block:"nearest",inline:"nearest"})}
 $("#search").addEventListener("input",()=>applyFilters());
 $("#favorites").addEventListener("click",()=>{onlyFavorites=!onlyFavorites;applyFilters()});
@@ -390,9 +722,10 @@ function renderCanvas(o,p){
  const c=o.c.getContext("2d"),id=o.type==="compare-b"?compareId:o.i<0?chosen:o.i,f=effects[id],w=o.w,h=o.h;
  if(!c||!w||!h)return; const isMini=o.type==="mini";let unit=Math.min(w,h)/(isMini?148:o.type==="hero"?166:158);
  c.setTransform(1,0,0,1,0,0);c.clearRect(0,0,w,h);c.setTransform(unit,0,0,unit,w/2,h*.5);c.lineJoin="round";c.lineCap="round";
- let clock=t + (o.type==="thumbnail"?id*.37:0);
- if(doneAt!==null&&o.i<0){let d=clamp((elapsed-doneAt)/.55);if(d<1){c.save();c.globalAlpha=1-d;c.scale(1-.25*d,1-.25*d);f.draw(c,clock,p,isMini||o.type==="thumbnail"&&[0,4,7].includes(id));c.restore()}check(c,p,clamp((elapsed-doneAt)/1.12));}
- else f.draw(c,clock,p,isMini||o.type==="thumbnail"&&[0,4,7].includes(id));
+ let clock=t + (o.type==="thumbnail"?(f.featured&&id>0?f.period*.43:id*.37):0);
+ if(f.presence){f.draw(c,clock,p,isMini||o.type==="thumbnail",isMini,o.i<0&&id===chosen);return}
+ if(doneAt!==null&&o.i<0){let d=clamp((elapsed-doneAt)/.55);if(d<1){c.save();c.globalAlpha=1-d;c.scale(1-.25*d,1-.25*d);f.draw(c,clock,p,isMini||o.type==="thumbnail"&&(f.featured||["v1-4","v1-7"].includes(f.id)),isMini);c.restore()}check(c,p,clamp((elapsed-doneAt)/1.12));}
+ else f.draw(c,clock,p,isMini||o.type==="thumbnail"&&(f.featured||["v1-4","v1-7"].includes(f.id)),isMini);
 }
 let seeking=false,resumeAfterSeek=false;
 const scrub=$("#scrub");
@@ -400,15 +733,15 @@ function rangeFill(el){el.style.setProperty("--progress",((Number(el.value)-Numb
 function render(){
  let p=palette();let now=performance.now();canvases.forEach(o=>{if(o.type!=="thumbnail"||!playing||!o.lastDraw||now-o.lastDraw>50){renderCanvas(o,p);o.lastDraw=now}});
  let e=doneAt!==null?doneAt:elapsed;$("#elapsed").textContent=e.toFixed(1)+"s";$("#inline-time").textContent=e.toFixed(1)+"s";
- let f=effects[chosen],pc=doneAt!==null?999:Math.min(999,phase(t,f.period)*1000);
+ let f=effects[chosen],pc=doneAt!==null&&!f.presence?999:Math.min(999,phase(t,f.period)*1000);if(f.presence)syncPresenceUI();
  if(!seeking)scrub.value=String(Math.min(999,Math.round(pc)));rangeFill(scrub);$("#phase-label").textContent=(Number(scrub.value)/1000*f.period).toFixed(1)+"s";
 }
 function updateToggle(){
  $("#toggle").setAttribute("aria-label",playing?"暂停":"播放");
  $("#playicon").innerHTML=playing?'<path d="M9 5v14m6-14v14"/>':'<path d="m8 5 12 7-12 7Z"/>';
- $("#stage-mode").textContent=doneAt!==null?"完成":playing?"正在思考":"已暂停";$("#inline-status").textContent=doneAt!==null?"思考完成":playing?"正在思考":"已暂停";
+ if(effects[chosen].presence){syncPresenceUI()}else{$("#stage-mode").textContent=doneAt!==null?"完成":playing?"正在思考":"已暂停";$("#inline-status").textContent=doneAt!==null?"思考完成":playing?"正在思考":"已暂停";}
 }
-function tick(now){if(!playing)return;let delta=last?Math.min((now-last)*.001,.07):0;last=now;if(!document.hidden){elapsed+=delta;t+=delta*speed;render()}raf=requestAnimationFrame(tick)}
+function tick(now){if(!playing)return;let delta=last?Math.min((now-last)*.001,.07):0;last=now;if(!document.hidden){elapsed+=delta;t+=delta*speed;if(effects[chosen].presence){presenceController.step(delta*speed,t);touch.strength*=Math.exp(-delta*(touch.down?1.2:5.1))}render()}raf=requestAnimationFrame(tick)}
 function go(){if(playing)return;playing=true;last=0;updateToggle();cancelAnimationFrame(raf);raf=requestAnimationFrame(tick)}
 function pause(){playing=false;cancelAnimationFrame(raf);updateToggle();render()}
 function updateStatus(){let d=doneAt!==null;$("#stage").dataset.complete=String(d);$("#inline-status").textContent=d?"思考完成":"正在思考";$("#done-label").textContent=d?"继续":"完成";updateToggle()}
@@ -416,16 +749,16 @@ const compareChoice=$("#compare-choice");
 categoryNames.forEach((name,k)=>{let group=document.createElement("optgroup");group.label=name;effects.forEach((f,i)=>{if(f.cat!==k)return;let opt=document.createElement("option");opt.value=String(i);opt.textContent=f.title;group.append(opt)});compareChoice.append(group)});
 compareChoice.addEventListener("change",()=>{compareId=Number(compareChoice.value);if(compareId===chosen)compareId=(chosen+1)%effects.length;compareLabels();render()});
 function compareLabels(){$("#compare-a-title").textContent=effects[chosen].title;compareChoice.value=String(compareId);$("#compare-a").setAttribute("aria-label",effects[chosen].title+"动效");$("#compare-b").setAttribute("aria-label",effects[compareId].title+"对比动效")}
-function select(i){if(i<0||i>=effects.length)return;chosen=i;t=0;elapsed=0;doneAt=null;const f=effects[i];if(compareId===chosen)compareId=(chosen+1)%effects.length;$("#selected-title").textContent=f.title;const tag=$("#selected-tag");tag.textContent=f.reference?f.reference[0]+" · 参考":f.inspiration||"原创";if(f.reference)tag.href=f.reference[1];else tag.removeAttribute("href");$("#duration").textContent=f.period.toFixed(1)+"s";hero.setAttribute("aria-label",f.title+"动画预览");cards.querySelectorAll(".card").forEach((n,j)=>n.setAttribute("aria-pressed",String(j===i)));compareLabels();updateStatus();render()}
+function select(i){if(i<0||i>=effects.length)return;chosen=i;t=0;elapsed=0;doneAt=null;const f=effects[i];presenceController.reset(0);touch.strength=0;$("#presence-panel").hidden=!f.presence;$("#stage").dataset.touch=String(f.id==="presence-plush");if(f.presence){$("#presence-source").href=f.reference[1];$("#presence-help").textContent=f.id==="presence-plush"?"在放大预览中拖动，感受毛绒回弹。":f.desc;compareId=0}if(i>0&&i<featuredCount)compareId=0;else if(compareId===chosen)compareId=(chosen+1)%effects.length;$("#selected-title").textContent=f.title;const tag=$("#selected-tag");tag.textContent=f.presence?"Bloub 启发":f.reference?f.reference[0]+" · 参考":f.inspiration||"原创";if(f.reference)tag.href=f.reference[1];else tag.removeAttribute("href");$("#duration").textContent=f.period.toFixed(1)+"s";hero.setAttribute("aria-label",f.title+"动画预览");cards.querySelectorAll(".card").forEach((n,j)=>n.setAttribute("aria-pressed",String(j===i)));compareLabels();updateStatus();render()}
 function setView(v){$("#stage").dataset.view=v;["hero","chat","compare"].forEach(x=>$("#view-"+x).setAttribute("aria-pressed",String(v===x)));canvases.forEach(fit);render()}
 $("#view-hero").addEventListener("click",()=>setView("hero"));$("#view-chat").addEventListener("click",()=>setView("chat"));$("#view-compare").addEventListener("click",()=>setView("compare"));
 $("#compare-next").addEventListener("click",()=>{let ids=(visibleIds.length?visibleIds:effects.map((_,i)=>i)).filter(i=>i!==chosen);if(!ids.length)ids=effects.map((_,i)=>i).filter(i=>i!==chosen);compareId=ids[(ids.indexOf(compareId)+1)%ids.length];compareLabels();render()});
 $("#toggle").addEventListener("click",()=>playing?pause():go());
-$("#restart").addEventListener("click",()=>{t=0;elapsed=0;doneAt=null;updateStatus();render();go()});
-$("#done").addEventListener("click",()=>{if(doneAt===null){doneAt=elapsed}else{doneAt=null;t=0;elapsed=0}updateStatus();go();render()});
+$("#restart").addEventListener("click",()=>{t=0;elapsed=0;doneAt=null;presenceController.reset(0);touch.strength=0;updateStatus();render();go()});
+$("#done").addEventListener("click",()=>{if(effects[chosen].presence){setPresence(presenceController.state==="done"?"idle":"done");return}if(doneAt===null){doneAt=elapsed}else{doneAt=null;t=0;elapsed=0}updateStatus();go();render()});
 $("#speed").addEventListener("input",e=>{speed=Number(e.target.value);$("#speedvalue").textContent=speed.toFixed(1)+"×";rangeFill(e.target);render()});
 scrub.addEventListener("pointerdown",()=>{resumeAfterSeek=playing;seeking=true;pause()});
-scrub.addEventListener("input",()=>{doneAt=null;t=Number(scrub.value)/1000*effects[chosen].period;elapsed=t/(speed||1);updateStatus();render()});
+scrub.addEventListener("input",()=>{doneAt=null;t=Number(scrub.value)/1000*effects[chosen].period;elapsed=t/(speed||1);if(effects[chosen].presence)presenceController.reset(t);updateStatus();render()});
 function endSeek(){if(!seeking)return;seeking=false;if(resumeAfterSeek)go();else render()}
 window.addEventListener("pointerup",endSeek);window.addEventListener("pointercancel",endSeek);
 document.addEventListener("keydown",e=>{if(e.target.closest("button,input,a"))return;if(e.code==="Space"){e.preventDefault();playing?pause():go()}else if(e.key==="ArrowRight")move(1);else if(e.key==="ArrowLeft")move(-1)});
@@ -433,12 +766,28 @@ function setTheme(isDark){dark=isDark;document.documentElement.dataset.theme=dar
 $("#theme").addEventListener("click",()=>setTheme(!dark));
 $("#download").addEventListener("click",()=>{
  // Reconstruct the portable single-file source from its original DOM script and stylesheet; no CDN/runtime dependency.
- const copy=document.documentElement.cloneNode(true);copy.dataset.theme="dark";copy.querySelector("#cards").replaceChildren();copy.querySelector("#filters").replaceChildren();copy.querySelector("#compare-choice").replaceChildren();copy.querySelector("#search").value="";copy.querySelector("#stage").dataset.view="hero";copy.querySelector("#speed").value="1";copy.querySelector("#speedvalue").textContent="1.0×";
- let txt="<!DOCTYPE html>\n"+copy.outerHTML,blob=new Blob([txt],{type:"text/html;charset=utf-8"}),url=URL.createObjectURL(blob),a=document.createElement("a");a.href=url;a.download="thinking-motion-lab-library.html";a.click();setTimeout(()=>URL.revokeObjectURL(url),1200)
+ const copy=document.documentElement.cloneNode(true);copy.dataset.theme="dark";copy.querySelector("#cards").replaceChildren();copy.querySelector("#filters").replaceChildren();copy.querySelector("#compare-choice").replaceChildren();copy.querySelector("#presence-actions").replaceChildren();copy.querySelector("#presence-panel").hidden=true;copy.querySelector("#search").value="";copy.querySelector("#stage").dataset.view="hero";copy.querySelector("#speed").value="1";copy.querySelector("#speedvalue").textContent="1.0×";copy.querySelectorAll(".archive-link,.bloub-shelf a").forEach(a=>{a.href=new URL(a.getAttribute("href"),location.href).href});copy.querySelectorAll('script[src="./bloub-shelf.js"]').forEach(e=>e.remove());copy.querySelectorAll(".bloub-tile canvas").forEach(e=>e.remove());
+ let txt="<!DOCTYPE html>\n"+copy.outerHTML,blob=new Blob([txt],{type:"text/html;charset=utf-8"}),url=URL.createObjectURL(blob),a=document.createElement("a");a.href=url;a.download="motion-lab-particle-studies.html";a.click();setTimeout(()=>URL.revokeObjectURL(url),1200)
 });
+const presenceButtons=$("#presence-actions");
+function syncPresenceUI(){const state=presenceController.state,mode=presenceController.mode, label=presenceStates.find(s=>s[0]===state)?.[1]||"待机";
+ $("#presence-current").textContent=(mode==="auto"?"自动 · ":"手动 · ")+label;
+ $("#stage-mode").textContent=label;$("#inline-status").textContent=label;
+ $("#stage").dataset.complete=String(state==="done");$("#done-label").textContent=state==="done"?"继续":"完成";
+ presenceButtons.querySelectorAll("button").forEach(b=>{const on=(mode==="auto"?b.dataset.state==="auto":b.dataset.state===state);if(b.getAttribute("aria-pressed")!==String(on))b.setAttribute("aria-pressed",String(on))});
+}
+function setPresence(next){if(!effects[chosen].presence)return;presenceController.set(next,t);if(reduced){presenceController.step(2,t);render()}else{go();render()}syncPresenceUI()}
+presenceStates.forEach(([key,label])=>{let b=document.createElement("button");b.type="button";b.dataset.state=key;b.textContent=label;b.setAttribute("aria-pressed",String(key==="auto"));b.addEventListener("click",()=>setPresence(key));presenceButtons.append(b)});
+function touchPoint(e,down){if(effects[chosen].id!=="presence-plush")return;const box=hero.getBoundingClientRect(),unit=Math.min(box.width,box.height)/166;if(!unit)return;const x=(e.clientX-box.left-box.width/2)/unit,y=(e.clientY-box.top-box.height/2)/unit;
+ let dx=x-touch.x,dy=y-touch.y,dist=Math.hypot(dx,dy);if(!touch.active){dx=0;dy=0;dist=0}
+ touch.x=x;touch.y=y;touch.active=true;touch.down=down;
+ if(dist>.15||down){const n=Math.max(1,dist);touch.dx=lerp(touch.dx,dx/n,.6);touch.dy=lerp(touch.dy,dy/n,.6);touch.strength=clamp(touch.strength+.14+dist*.045);if(!playing&&!reduced)go();render()}
+}
+hero.addEventListener("pointerdown",e=>{if(effects[chosen].id==="presence-plush"){hero.setPointerCapture(e.pointerId);touchPoint(e,true)}});hero.addEventListener("pointermove",e=>{if(e.pointerType!=="touch"||touch.down)touchPoint(e,touch.down)});function releaseTouch(){touch.down=false;touch.active=false}hero.addEventListener("pointerup",releaseTouch);hero.addEventListener("pointerleave",releaseTouch);hero.addEventListener("pointercancel",releaseTouch);
 document.addEventListener("visibilitychange",()=>{last=0;if(!document.hidden&&!playing)render()});
 applyFilters();rangeFill($("#speed"));setView("hero");select(0);try{setTheme(localStorage.getItem("motion-lab-theme")!=="light")}catch{setTheme(true)}updateToggle();if(playing)raf=requestAnimationFrame(tick);
-window.motionLab={select,play:go,pause,setTheme,get catalog(){return effects.map(f=>({title:f.title,id:f.id,category:categoryNames[f.cat],reference:f.reference||null}))},get selected(){return chosen},get playing(){return playing},get time(){return t},get effects(){return effects.map(x=>x.title)}};
+window.motionLab={select,play:go,pause,setTheme,setPresence,get presence(){return {state:presenceController.state,mode:presenceController.mode,pose:presenceController.pose}},get catalog(){return effects.map(f=>({title:f.title,id:f.id,category:categoryNames[f.cat],reference:f.reference||null}))},get selected(){return chosen},get playing(){return playing},get time(){return t},get effects(){return effects.map(x=>x.title)}};
 </script>
+<script type="module" src="./bloub-shelf.js"></script>
 </body>
 </html>

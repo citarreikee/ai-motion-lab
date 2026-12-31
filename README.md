@@ -1,25 +1,35 @@
-# Motion Lab · AI 动效库
+# Motion Lab · AI 思考动效实验室
 
-72 款实时运行的 AI 思考、等待和工作状态动效。纯 HTML、CSS、JavaScript 和 Canvas 2D，无需安装依赖或接入模型 API。
+一个交互式 AI 思考、等待、工作状态的前端动效库。包含 87 款实验室动效（含 12 款精选粒子系列）、产品设计参考，以及独立的 Bloub 原版交互实验室。
 
-## 使用
+## 运行
 
-直接在现代浏览器打开 `index.html`，也可以在本地启动静态服务器：
+无需 npm 安装或模型 API。建议使用静态 HTTP 服务（ES Modules 需要通过 HTTP 加载）：
 
 ```sh
 python3 -m http.server 8000
 ```
 
-然后访问 `http://localhost:8000`。
+打开 http://localhost:8000/ 。
 
-- 7 类视觉语言：粒子、几何、流体、声波、极简、界面、角色
-- 60 款原创设计、12 款参考或风格重构（其中 11 款附原始设计资料链接）
-- 中英文搜索、按分类筛选、浏览器本地收藏、随机浏览
-- 放大 / 聊天内嵌 / 双画面对比、时间轴、变速、完成状态和明暗主题
-- 源码按钮可下载自包含 HTML；收藏和主题仅保存在本机浏览器中
+- 首页：搜索、分类、收藏、对比、聊天内嵌预览、播放速度、时间轴、结束状态和明暗主题。
+- [产品动效研究](product-studies.html)：附出处的设计研究；闭源产品案例为独立视觉近似，并非官方实现。
+- [Bloub 原版实验室](bloub.html)：14 种形状、4 种材质、6 种持续状态、10 种动作；使用原版核心引擎，配套独立交互界面。
+- Bloub 的高级材质需要 WebGL 2。没有 WebGL 2 时，平面模式使用原版采样数据的 Canvas 2D 兼容渲染，其他材质显示原版静态预览图。
 
-## 项目结构
+## 结构
 
-`index.html` 包含全部界面、动效绘制函数、案例元数据和交互逻辑。新增案例使用 `add()` 登记；动画函数通过 Canvas 2D 绘制，按时间参数计算当前画面。
+- `index.html`：完整案例库与粒子精选。
+- `product-studies.html`：独立产品参考研究。
+- `bloub.html`、`bloub-*.js`：Bloub 实验室与首页入口。
+- `vendor/bloub/`：固定版本的原版核心、原版预览素材、许可证与来源说明。
 
-产品参考案例均为独立重构，不包含官方实现或资产，也不代表 AI 真实内部推理过程。参考出处在相应案例的预览标题旁。
+## 开源来源与署名
+
+Bloub 由 **Jérémy Perret / MeowSora** 创作，遵循 MIT 许可。此项目采用 [上游原版核心](https://github.com/meowsora/bloub/tree/5e8392623d2da16504d67ba6eeb36038963510d0/packages/core/src)（仅移除 TypeScript 类型以便浏览器运行），未将原作者实现冒充为本项目原创。
+
+- [上游仓库](https://github.com/meowsora/bloub)
+- [完整 MIT 许可证](vendor/bloub/LICENSE.txt)
+- [固定版本与来源说明](vendor/bloub/UPSTREAM.txt)
+
+Grok 等产品的风格研究以及其他参考案例在对应页面标注原始设计资料；不代表产品官方实现或 AI 的实际内部推理过程。独立角色实验与 Bloub 原版分别展示。
