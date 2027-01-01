@@ -1,0 +1,6 @@
+Bloub — original unmodified upstream core, TypeScript types removed for browser execution.
+Source: https://github.com/meowsora/bloub
+Commit: 5e8392623d2da16504d67ba6eeb36038963510d0
+Package: packages/core/src
+Copyright (c) 2026 Jérémy Perret and MeowSora. MIT; see LICENSE.txt.
+Motion Lab supplies only the surrounding UI.

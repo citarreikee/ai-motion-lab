@@ -1,0 +1,31 @@
+<!doctype html><meta charset="utf-8"><body><script type="module">
+import {resolveOptions} from './vendor/bloub/player/options.js';
+import {createSampler} from './vendor/bloub/player/sampler.js';
+import {createRenderer} from './vendor/bloub/webgl/renderer.js';
+import {loadMaterial} from './vendor/bloub/materials/index.js';
+try{
+const canvas=document.createElement('canvas'),size=418;
+canvas.width=canvas.height=size;
+const gl=canvas.getContext('webgl2',{antialias:false,preserveDrawingBuffer:true,depth:false,stencil:false});
+const renderer=createRenderer(gl);
+const presets=PRESETS;
+const data=[];
+for (const [i,preset] of Object.values(presets).entries()){
+ const opts=resolveOptions({...preset,size,theme:"dark",follow:false}),scene=opts.scene;
+ const sampler=createSampler(i*.537%1.4),frame=sampler.sample(opts,0,null);
+ const duration=[7600,7600,5600,3200][i], poses=[],tex=[];
+ for(let ms=0;ms<duration;ms+=40){
+   const f=sampler.sample(opts,ms,null),a=f.transform;
+   const points=f.eyes.flatMap(e=>Array.from({length:24},(_,j)=>{
+      const v=e.points[Math.floor(j*e.points.length/24)];return [v.x,v.y]}).flat());
+   poses.push([a.x,a.y,a.roll,a.scaleX,a.scaleY,...points].map(v=>Math.round(v*12000)));
+ }
+ const input={create:await loadMaterial(scene.material),owner:{},settings:scene.material,size,still:false,state:scene.targetState,contact:null,onCleanupError:console.error};
+ const base={...frame,eyes:[],transform:{x:0,y:0,scaleX:1,scaleY:1,roll:0}};
+ const draw=(f,time)=>{renderer.draw(f,scene.colors,{...input,clock:time});return canvas.toDataURL().split(',')[1]};
+ if(i)for(const t of i==2?[0,1.4,2.8,4.2]:[0])tex.push(draw(base,t));
+ data.push({preset,ref:draw(frame,0),tex,poses,colors:scene.colors,radii:Array.from(frame.body.radii)});
+}
+document.body.textContent=JSON.stringify(data);
+}catch(e){document.body.textContent='ERROR '+e.stack+' '+e.cause?.stack}
+</script>
